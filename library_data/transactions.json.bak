@@ -1,0 +1,16 @@
+[
+  {
+    "type": "borrow",
+    "member_id": 1,
+    "member_name": "akshita",
+    "book_title": "Harry Potter",
+    "date": "2026-05-09"
+  },
+  {
+    "type": "borrow",
+    "member_id": 2,
+    "member_name": "akshita",
+    "book_title": "Harry Potter",
+    "date": "2026-05-09"
+  }
+]

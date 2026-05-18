@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Harry Potter",
+    "author": "J.K. Rowling",
+    "genre": " fantasy literature",
+    "totalCopies": 5,
+    "availableCopies": 5
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "genre": "fantasy",
+    "totalCopies": 6,
+    "availableCopies": 6
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "genre": "Thriller",
+    "totalCopies": 7,
+    "availableCopies": 6
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Fiction",
+    "totalCopies": 10,
+    "availableCopies": 10
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "genre": "Science Fiction",
+    "totalCopies": 15,
+    "availableCopies": 15
+  },
+  {
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "genre": "Mystery",
+    "totalCopies": 20,
+    "availableCopies": 20
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson ",
+    "genre": "Mystery/Thriller",
+    "totalCopies": 21,
+    "availableCopies": 21
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "author": "J.K. Rowling ",
+    "genre": "Fantasy/YA",
+    "totalCopies": 30,
+    "availableCopies": 29
+  }
+]

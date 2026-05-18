@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "akshita",
+    "email": "akshita@gmail.com",
+    "borrowedBooks": [
+      "Harry Potter"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "akshita",
+    "email": "akshitaa@gmail.com",
+    "borrowedBooks": []
+  }
+]

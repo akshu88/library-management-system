@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "akshita",
+    "email": "akshita@gmail.com",
+    "borrowedBooks": [
+      "Harry Potter and the Sorcerer's Stone",
+      "Gone Girl"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "akshat",
+    "email": "akshat@gmail.com",
+    "borrowedBooks": []
+  },
+  {
+    "id": 3,
+    "name": "mahi",
+    "email": "mahi@gmail.com",
+    "borrowedBooks": []
+  },
+  {
+    "id": 4,
+    "name": "harsh",
+    "email": "harsh@gmail.com",
+    "borrowedBooks": []
+  },
+  {
+    "id": 5,
+    "name": "akarsh",
+    "email": "akarsh@gmail.com",
+    "borrowedBooks": []
+  }
+]
